@@ -1,14 +1,9 @@
-Naviguer entre les pages
-
-Afficher les infos de contact
-
-Modifier les infos de contact en tant qu'admin
-
-Lire des articles
-
-Créer des articles en tant qu'admin
-
-Modifier le style du site en tant qu'admin
+* Naviguer entre les pages
+* Afficher les infos de contact
+* Modifier les infos de contact en tant qu'admin
+* Lire des articles
+* Créer des articles en tant qu'admin
+* Modifier le style du site en tant qu'admin
 
 	[Accueil]
 
